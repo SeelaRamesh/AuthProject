@@ -43,3 +43,11 @@ end
 
 
 gem "devise", "~> 4.9"
+
+gem "doorkeeper", "~> 5.8"
+
+
+
+gem "active_model_serializers", "~> 0.10.15"
+
+gem "pundit", "~> 2.5"
